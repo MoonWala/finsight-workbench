@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Audit hashes cover the exact bytes of the published report bundle.
+examples/phase7/real_battery/artifacts/** -text

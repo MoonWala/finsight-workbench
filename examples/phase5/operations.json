@@ -1,0 +1,46 @@
+{
+  "context": {
+    "entity_id": "SYNTHETIC",
+    "data_kind": "test",
+    "sector_kind": "nonfinancial",
+    "currency": "CNY",
+    "monetary_unit": "百万CNY",
+    "as_of": "2024-12-31",
+    "sources": [
+      {
+        "source_id": "synthetic:phase5",
+        "locator": "基期与手算假设",
+        "available_on": "2024-12-31"
+      }
+    ]
+  },
+  "scenario": "base",
+  "opening_year": 2024,
+  "opening": {
+    "cash": "30",
+    "receivables": "20",
+    "inventory": "10",
+    "ppe": "100",
+    "payables": "20",
+    "debt": "40",
+    "equity": "100"
+  },
+  "years": [
+    {
+      "year": 2025,
+      "sales_volume": "100",
+      "unit_price": "2",
+      "unit_cost": "1",
+      "operating_expense_ratio": ".10",
+      "depreciation": "10",
+      "tax_rate": ".25",
+      "interest_rate": ".10",
+      "capex_ratio": ".10",
+      "receivable_days": "36.5",
+      "inventory_days": "36.5",
+      "payable_days": "73",
+      "net_borrowing": "5",
+      "dividends": "10"
+    }
+  ]
+}

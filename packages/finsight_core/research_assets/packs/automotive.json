@@ -1,0 +1,130 @@
+{
+  "industry_id": "automotive",
+  "title": "汽车",
+  "version": "1.0.0",
+  "aliases": [
+    "整车",
+    "新能源汽车",
+    "vehicle"
+  ],
+  "scope": "按乘用车、商用车、动力类型、区域与渠道明确销量范围。",
+  "metrics": [
+    {
+      "id": "sales_volume",
+      "label": "销量",
+      "definition": "同渠道及同区域交付辆数",
+      "unit": "辆",
+      "frequency": "月",
+      "source_ids": [
+        "filings",
+        "industry"
+      ]
+    },
+    {
+      "id": "export_share",
+      "label": "出口占比",
+      "definition": "出口辆数÷同一统计口径总销量",
+      "unit": "%",
+      "frequency": "月",
+      "source_ids": [
+        "industry",
+        "filings"
+      ]
+    },
+    {
+      "id": "asp",
+      "label": "平均销售单价",
+      "definition": "整车业务收入÷同范围交付量",
+      "unit": "元/辆",
+      "frequency": "季度",
+      "source_ids": [
+        "filings"
+      ]
+    },
+    {
+      "id": "unit_profit",
+      "label": "单车利润",
+      "definition": "可分摊的整车利润÷同范围车辆交付量",
+      "unit": "元/辆",
+      "frequency": "季度",
+      "source_ids": [
+        "filings"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "filings",
+      "label": "车企产销快报及分部财报",
+      "role": "上市公司披露"
+    },
+    {
+      "id": "industry",
+      "label": "中汽协、乘联会或海关",
+      "role": "行业分母及批发零售、出口口径"
+    }
+  ],
+  "research_framework": [
+    "确定批发、零售或交付口径",
+    "以地区、动力和车型拆解销量变化",
+    "用价格及单车利润验证产品结构"
+  ],
+  "hypotheses": [
+    {
+      "question": "海外是否成为销量净增量的主要来源？",
+      "supports": [
+        "口径一致的海外增量高于境内增量",
+        "海外份额上升"
+      ],
+      "falsifier": "出口增加但海外终端交付和销量贡献未同步"
+    }
+  ],
+  "anomaly_rules": [
+    {
+      "id": "volume_profit_divergence",
+      "inputs": [
+        "sales_volume",
+        "unit_profit"
+      ],
+      "condition": "销量同比改善同时单车利润下降",
+      "check_first": "检查促销、汇率和车型组合"
+    }
+  ],
+  "forecast_spec": {
+    "approach": "车型及区域驱动预测",
+    "identity": "总收入＝各车型区域的销量×平均售价之和",
+    "inputs": [
+      "sales_volume",
+      "asp"
+    ],
+    "guardrail": "统一收入确认和交付期间，对产品切换单列情景"
+  },
+  "chart_templates": [
+    {
+      "title": "销量与出口占比",
+      "chart_type": "bar_line",
+      "metrics": [
+        "sales_volume",
+        "export_share"
+      ]
+    },
+    {
+      "title": "单位售价及利润",
+      "chart_type": "line",
+      "metrics": [
+        "asp",
+        "unit_profit"
+      ]
+    }
+  ],
+  "report_outline": [
+    "结论与口径",
+    "销量与渠道",
+    "品牌、地区与车型贡献",
+    "量价及盈利",
+    "催化剂与风险"
+  ],
+  "methods": [
+    "vehicle_sales_bridge"
+  ]
+}

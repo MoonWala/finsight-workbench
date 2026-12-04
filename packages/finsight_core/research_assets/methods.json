@@ -1,0 +1,192 @@
+[
+  {
+    "method_id": "vehicle_sales_bridge",
+    "title": "整车销量与区域、品牌结构拆解",
+    "industry": "automotive",
+    "report_type": "company_comment",
+    "research_questions": [
+      "总销量变化由哪个地区、品牌和车型驱动？",
+      "交付改善是否持续到季度？"
+    ],
+    "methods": [
+      "以同口径销量分组对账",
+      "比较同比、环比和累计",
+      "以披露快报核对研究判断"
+    ],
+    "indicators": [
+      "销量",
+      "出口占比",
+      "品牌销量",
+      "ASP"
+    ],
+    "charts": [
+      "按地区堆叠的销量趋势",
+      "销量变化贡献图"
+    ],
+    "evidence_requirements": [
+      "公司月度产销公告",
+      "同口径行业销量及海外交付",
+      "分品牌/车型披露"
+    ],
+    "limitations": [
+      "海外销量与出口、批发与零售各自定义",
+      "单月基数、工作日和月末交付扰动需单列"
+    ],
+    "keywords": [
+      "销量",
+      "出口",
+      "车型",
+      "品牌"
+    ],
+    "sources": [
+      {
+        "title": "比亚迪2026年8月销量点评：销量连续环比改善，出口再创新高、二代刀片切换加速",
+        "publisher": "东吴证券",
+        "published_on": "2026-09-02",
+        "url": "https://www.sdyanbao.com/detail/992684",
+        "pages": [
+          1
+        ],
+        "scope": "公开预览首页，研究方法"
+      },
+      {
+        "title": "比亚迪股份有限公司2026年8月产销快报",
+        "publisher": "比亚迪",
+        "published_on": "2026-09-02",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-09-02/1225541694.PDF",
+        "pages": [
+          1
+        ],
+        "scope": "公司披露的产销表及统计口径"
+      }
+    ]
+  },
+  {
+    "method_id": "slg_cohort_monetization",
+    "title": "游戏品类景气与产品生命周期",
+    "industry": "gaming",
+    "report_type": "industry_deep_dive",
+    "research_questions": [
+      "品类增长是否由新作驱动？",
+      "买量增长能否转为留存和回收？"
+    ],
+    "methods": [
+      "将品类规模拆到市场与产品",
+      "以产品发行时间对齐不同队列",
+      "分别研究买量、运营与商业化"
+    ],
+    "indicators": [
+      "流水",
+      "DAU",
+      "D30留存",
+      "ARPU",
+      "买量成本"
+    ],
+    "charts": [
+      "产品流水趋势",
+      "留存曲线",
+      "单批用户回收曲线"
+    ],
+    "evidence_requirements": [
+      "公司产品运营披露",
+      "应用商店估计及覆盖说明",
+      "可获授权的队列运营数据"
+    ],
+    "limitations": [
+      "流水、确认收入和渠道分成需分别定义",
+      "单一商店估值不代表全平台"
+    ],
+    "keywords": [
+      "SLG",
+      "流水",
+      "买量",
+      "留存",
+      "Kingshot"
+    ],
+    "sources": [
+      {
+        "title": "游戏行业系列深度（四）：SLG品类专题，景气度提升，《Kingshot》增长趋势显著",
+        "publisher": "广发证券",
+        "published_on": "2025-04-27",
+        "url": "https://www.sdyanbao.com/detail/887781",
+        "pages": [
+          1
+        ],
+        "scope": "公开摘要，品类与产品研究思路"
+      },
+      {
+        "title": "产品从换皮到长周期，游戏行业增长确定性提升",
+        "publisher": "东方证券",
+        "published_on": "2025-07-06",
+        "url": "https://download.s21i.co99.net/30295522/0/0/ABUIABA9GAAg8_ShxAYo3PfXYQ.pdf",
+        "pages": [1, 12],
+        "scope": "本地核对首页和第12页，品类增长与长周期产品对比"
+      }
+    ]
+  },
+  {
+    "method_id": "pv_supply_demand",
+    "title": "光伏供需、产能退出与价格修复",
+    "industry": "renewable_energy",
+    "report_type": "industry_strategy",
+    "research_questions": [
+      "装机放缓时有效供给是否同步收缩？",
+      "库存、价格和单位毛利是否验证出清？"
+    ],
+    "methods": [
+      "按地域拆解终端装机",
+      "将产能、产量、库存与需求统一到产业环节",
+      "比较技术路线和单位成本"
+    ],
+    "indicators": [
+      "并网装机",
+      "有效产能",
+      "利用率",
+      "库存",
+      "产品价格"
+    ],
+    "charts": [
+      "分地区装机与增速",
+      "产能利用率趋势",
+      "供需平衡表"
+    ],
+    "evidence_requirements": [
+      "能源主管部门装机数据",
+      "行业机构产能与价格统计",
+      "公司公告的有效产能"
+    ],
+    "limitations": [
+      "GW 交流侧和直流侧要换算",
+      "年末名义产能不能直接当期内有效供给"
+    ],
+    "keywords": [
+      "装机",
+      "产能",
+      "光伏",
+      "供给",
+      "储能"
+    ],
+    "sources": [
+      {
+        "title": "光伏行业2026年中期展望：能源变局催生光储刚需，太空光伏打开成长空间",
+        "publisher": "东兴证券",
+        "published_on": "2026-06-18",
+        "url": "https://pdf.dfcfw.com/pdf/H3_AP202606211823706346_1.pdf?1782040453000.pdf=",
+        "pages": [
+          1
+        ],
+        "scope": "报告首页摘要，行业策略结构"
+      },
+      {
+        "title": "供给侧拐点已至，供需逐步修复——2026年光伏策略报告",
+        "publisher": "东吴证券",
+        "published_on": "2025-12-14",
+        "url": "https://pic-test-gjmetal-1324067834.cos.ap-shanghai.myqcloud.com/newsv2/a484eb19a0834722b357a6efaf7e208420251223164320.pdf",
+        "pages": [
+          1, 7
+        ],
+        "scope": "本地核对封面与第7页，装机数据的区域和分布式口径"
+      }
+    ]
+  }
+]

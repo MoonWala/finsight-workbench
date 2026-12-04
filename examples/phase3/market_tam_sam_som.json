@@ -1,0 +1,25 @@
+{
+  "context": {
+    "industry": "汽车",
+    "scope": "合成案例，中国乘用车口径",
+    "period_start": "2024-01-01",
+    "period_end": "2024-12-31",
+    "as_of": "2025-04-30",
+    "data_kind": "test",
+    "sources": [
+      {
+        "source": "Phase 3 手算夹具",
+        "locator": "示例输入表",
+        "available_on": "2025-04-01"
+      }
+    ]
+  },
+  "currency": "CNY",
+  "quantity_unit": "辆",
+  "model": {
+    "method": "tam_sam_som",
+    "tam": "100000",
+    "serviceable_share": "0.5",
+    "obtainable_share_of_sam": "0.2"
+  }
+}

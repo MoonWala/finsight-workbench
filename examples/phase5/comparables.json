@@ -1,0 +1,78 @@
+{
+  "context": {
+    "entity_id": "SYNTHETIC",
+    "data_kind": "test",
+    "sector_kind": "nonfinancial",
+    "currency": "CNY",
+    "monetary_unit": "亿元",
+    "as_of": "2024-12-31",
+    "sources": [
+      {
+        "source_id": "synthetic:phase5",
+        "locator": "基期与手算假设",
+        "available_on": "2024-12-31"
+      }
+    ]
+  },
+  "multiple": "PE",
+  "period_basis": "TTM",
+  "cohort": "同口径合成样本",
+  "target_fundamental": "12",
+  "peers": [
+    {
+      "entity_id": "A",
+      "fundamental": "10",
+      "valuation_basis": "100",
+      "period_basis": "TTM",
+      "evidence": {
+        "source_id": "synthetic:A",
+        "locator": "可比表",
+        "available_on": "2024-12-31"
+      }
+    },
+    {
+      "entity_id": "B",
+      "fundamental": "12",
+      "valuation_basis": "168",
+      "period_basis": "TTM",
+      "evidence": {
+        "source_id": "synthetic:B",
+        "locator": "可比表",
+        "available_on": "2024-12-31"
+      }
+    },
+    {
+      "entity_id": "LOSS",
+      "fundamental": "-2",
+      "valuation_basis": "40",
+      "period_basis": "TTM",
+      "evidence": {
+        "source_id": "synthetic:LOSS",
+        "locator": "可比表",
+        "available_on": "2024-12-31"
+      }
+    },
+    {
+      "entity_id": "FUTURE",
+      "fundamental": "20",
+      "valuation_basis": "400",
+      "period_basis": "TTM",
+      "evidence": {
+        "source_id": "synthetic:FUTURE",
+        "locator": "可比表",
+        "available_on": "2025-01-02"
+      }
+    },
+    {
+      "entity_id": "FORWARD",
+      "fundamental": "20",
+      "valuation_basis": "200",
+      "period_basis": "FY+1",
+      "evidence": {
+        "source_id": "synthetic:FORWARD",
+        "locator": "可比表",
+        "available_on": "2024-12-31"
+      }
+    }
+  ]
+}

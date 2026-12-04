@@ -1,0 +1,62 @@
+{
+  "context": {
+    "industry": "汽车",
+    "scope": "合成案例，中国乘用车口径",
+    "period_start": "2024-01-01",
+    "period_end": "2024-12-31",
+    "as_of": "2025-04-30",
+    "data_kind": "test",
+    "sources": [
+      {
+        "source": "Phase 3 手算夹具",
+        "locator": "示例输入表",
+        "available_on": "2025-04-01"
+      }
+    ]
+  },
+  "baseline_start": "2023-01-01",
+  "baseline_end": "2023-12-31",
+  "currency": "CNY",
+  "quantity_unit": "辆",
+  "method": "sequential_mix",
+  "baseline": [
+    {
+      "product": "A",
+      "region": "境内",
+      "local_currency": "CNY",
+      "volume": "40",
+      "price": "20",
+      "unit_cost": "12",
+      "fx_to_reporting": "1"
+    },
+    {
+      "product": "A",
+      "region": "海外",
+      "local_currency": "USD",
+      "volume": "60",
+      "price": "4",
+      "unit_cost": "2",
+      "fx_to_reporting": "5"
+    }
+  ],
+  "current": [
+    {
+      "product": "A",
+      "region": "境内",
+      "local_currency": "CNY",
+      "volume": "60",
+      "price": "21",
+      "unit_cost": "12",
+      "fx_to_reporting": "1"
+    },
+    {
+      "product": "A",
+      "region": "海外",
+      "local_currency": "USD",
+      "volume": "40",
+      "price": "4",
+      "unit_cost": "2",
+      "fx_to_reporting": "6"
+    }
+  ]
+}

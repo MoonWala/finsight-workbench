@@ -1,0 +1,10 @@
+entity_id,period_start,period_end,period_type,published_at,available_at,revision_id,currency,unit,consolidation,revenue,operating_cost,total_assets,total_liabilities,operating_cash_flow,net_profit,total_equity,current_assets,inventory,receivables,current_liabilities,capex,ebit,interest_expense,nopat,invested_capital
+A,2023-01-01,2023-12-31,annual,2024-03-31,2024-03-31,original,CNY,million,consolidated,100,70,180,80,14,10,100,90,15,18,40,8,14,4,12,130
+A,2024-01-01,2024-12-31,annual,2025-04-01,2025-04-01,original,CNY,million,consolidated,125,75,220,100,24,22,120,120,25,22,60,10,25,5,20,150
+B,2024-01-01,2024-12-31,annual,2025-04-01,2025-04-01,original,CNY,ten_thousand,consolidated,10000,7000,15000,6000,1800,1000,9000,,,,,,,,,
+C,2024-01-01,2024-12-31,annual,2025-04-01,2025-04-01,original,CNY,million,consolidated,75,60,110,50,12,8,60,,,,,,,,,
+FOREIGN,2024-01-01,2024-12-31,annual,2025-04-01,2025-04-01,original,USD,million,consolidated,150,80,300,200,24,15,100,,,,,,,,,
+A,2024-01-01,2024-03-31,ytd,2024-04-20,2024-04-20,original,CNY,million,consolidated,25,16,190,80,6,3,110,100,16,19,46,2,5,1,4,135
+A,2024-01-01,2024-06-30,ytd,2024-08-01,2024-08-01,original,CNY,million,consolidated,55,34,200,87,12,8,113,104,18,20,48,4,9,2,8,140
+A,2024-01-01,2024-09-30,ytd,2024-10-27,2024-10-27,original,CNY,million,consolidated,90,55,210,93,19,15,117,110,21,21,54,7,17,3,14,145
+A,2024-01-01,2024-09-30,ytd,2025-03-01,2025-03-01,revision-1,CNY,million,consolidated,92,56,210,93,19,15,117,110,21,21,54,7,17,3,14,145

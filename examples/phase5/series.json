@@ -1,0 +1,98 @@
+{
+  "series": {
+    "entity_id": "SYNTHETIC",
+    "metric": "revenue",
+    "unit": "百万CNY",
+    "scope": "合成经营序列",
+    "data_kind": "test",
+    "frequency": "monthly",
+    "observations": [
+      {
+        "period_end": "2023-01-31",
+        "revision_id": "initial",
+        "value": "100",
+        "evidence": {
+          "source_id": "synthetic:historical-series",
+          "locator": "2023-01-31:initial",
+          "available_on": "2023-02-05"
+        }
+      },
+      {
+        "period_end": "2023-02-28",
+        "revision_id": "initial",
+        "value": "110",
+        "evidence": {
+          "source_id": "synthetic:historical-series",
+          "locator": "2023-02-28:initial",
+          "available_on": "2023-03-05"
+        }
+      },
+      {
+        "period_end": "2023-03-31",
+        "revision_id": "initial",
+        "value": "120",
+        "evidence": {
+          "source_id": "synthetic:historical-series",
+          "locator": "2023-03-31:initial",
+          "available_on": "2023-04-05"
+        }
+      },
+      {
+        "period_end": "2023-04-30",
+        "revision_id": "initial",
+        "value": "130",
+        "evidence": {
+          "source_id": "synthetic:historical-series",
+          "locator": "2023-04-30:initial",
+          "available_on": "2023-05-05"
+        }
+      },
+      {
+        "period_end": "2023-05-31",
+        "revision_id": "initial",
+        "value": "140",
+        "evidence": {
+          "source_id": "synthetic:historical-series",
+          "locator": "2023-05-31:initial",
+          "available_on": "2023-06-05"
+        }
+      },
+      {
+        "period_end": "2023-06-30",
+        "revision_id": "initial",
+        "value": "150",
+        "evidence": {
+          "source_id": "synthetic:historical-series",
+          "locator": "2023-06-30:initial",
+          "available_on": "2023-07-05"
+        }
+      },
+      {
+        "period_end": "2023-02-28",
+        "revision_id": "late_restatement",
+        "value": "777",
+        "evidence": {
+          "source_id": "synthetic:historical-series",
+          "locator": "2023-02-28:late_restatement",
+          "available_on": "2023-09-10"
+        }
+      },
+      {
+        "period_end": "2023-04-30",
+        "revision_id": "future_restatement",
+        "value": "888",
+        "evidence": {
+          "source_id": "synthetic:historical-series",
+          "locator": "2023-04-30:future_restatement",
+          "available_on": "2023-10-10"
+        }
+      }
+    ]
+  },
+  "as_of": "2023-04-07",
+  "origin_period": "2023-03-31",
+  "horizon": 2,
+  "model": {
+    "method": "linear_trend"
+  }
+}

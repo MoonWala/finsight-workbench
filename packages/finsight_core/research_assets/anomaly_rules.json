@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "FIN001",
+    "title": "营收增长与经营现金流下降",
+    "category": "financial",
+    "severity": "high",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "revenue",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".10"
+      },
+      {
+        "metric": "operating_cash_flow",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "回款变慢或信用扩张",
+        "required_checks": [
+          "应收账龄",
+          "回款记录",
+          "信用政策"
+        ],
+        "possible_counterevidence": "报告后回款正常且信用政策稳定"
+      },
+      {
+        "id": "H2",
+        "explanation": "季节性备货或付款节奏变化",
+        "required_checks": [
+          "库存构成",
+          "历史同期",
+          "付款计划"
+        ],
+        "possible_counterevidence": "历史同期未见类似库存和付款变化"
+      }
+    ]
+  },
+  {
+    "id": "FIN002",
+    "title": "应收账款增速持续超过营收",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "receivables",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".10",
+        "compare_metric": "revenue"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "账期拉长",
+        "required_checks": [
+          "客户账龄",
+          "信用政策"
+        ],
+        "possible_counterevidence": "账龄与合同条款稳定"
+      },
+      {
+        "id": "H2",
+        "explanation": "大额项目临近期末验收",
+        "required_checks": [
+          "交付验收",
+          "期后回款"
+        ],
+        "possible_counterevidence": "订单结构与历史同期一致"
+      }
+    ]
+  },
+  {
+    "id": "FIN003",
+    "title": "存货增速持续超过营业成本",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "inventory",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".12",
+        "compare_metric": "operating_cost"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "滞销或供给过剩",
+        "required_checks": [
+          "库龄",
+          "产销率"
+        ],
+        "possible_counterevidence": "出货与订单显示存货很快消化"
+      },
+      {
+        "id": "H2",
+        "explanation": "新品或节前备货",
+        "required_checks": [
+          "新品计划",
+          "历史同期"
+        ],
+        "possible_counterevidence": "备货集中于旧产品"
+      }
+    ]
+  },
+  {
+    "id": "FIN004",
+    "title": "归母净利增长而扣非净利回落",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "net_profit_parent",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".10"
+      },
+      {
+        "metric": "net_profit_ex_nonrecurring",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.10"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "非经常性项目抬升利润",
+        "required_checks": [
+          "非经常性损益明细"
+        ],
+        "possible_counterevidence": "利润差异来自报表更正"
+      },
+      {
+        "id": "H2",
+        "explanation": "一次性经营开支压制扣非利润",
+        "required_checks": [
+          "一次性费用",
+          "管理层说明"
+        ],
+        "possible_counterevidence": "相关费用持续重复"
+      }
+    ]
+  },
+  {
+    "id": "FIN005",
+    "title": "ROE改善而ROIC下行",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "roe_average",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".02",
+        "unit": "ratio"
+      },
+      {
+        "metric": "roic_average",
+        "transform": "change",
+        "op": "le",
+        "threshold": "-.02",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "杠杆或股本变化",
+        "required_checks": [
+          "权益乘数",
+          "债务与回购"
+        ],
+        "possible_counterevidence": "资本结构和回购无实质变化"
+      },
+      {
+        "id": "H2",
+        "explanation": "投入资本先于利润释放",
+        "required_checks": [
+          "在建工程",
+          "项目爬坡情况"
+        ],
+        "possible_counterevidence": "资本化项目已稳定运营"
+      }
+    ]
+  },
+  {
+    "id": "FIN006",
+    "title": "毛利率改善而营业利润率下降",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "gross_margin",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".02",
+        "unit": "ratio"
+      },
+      {
+        "metric": "operating_margin",
+        "transform": "change",
+        "op": "le",
+        "threshold": "-.02",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "费用率上升",
+        "required_checks": [
+          "费用率分解"
+        ],
+        "possible_counterevidence": "费用率未上升"
+      },
+      {
+        "id": "H2",
+        "explanation": "资产减值或其他损益变动",
+        "required_checks": [
+          "损益附注"
+        ],
+        "possible_counterevidence": "减值与其他损益保持稳定"
+      }
+    ]
+  },
+  {
+    "id": "FIN007",
+    "title": "短期有息债务增长与现金回落",
+    "category": "financial",
+    "severity": "high",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "short_term_debt",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".20"
+      },
+      {
+        "metric": "cash_and_equivalents",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "再融资压力上升",
+        "required_checks": [
+          "到期债务表",
+          "授信余额"
+        ],
+        "possible_counterevidence": "续贷及可动用资金足以覆盖到期债务"
+      },
+      {
+        "id": "H2",
+        "explanation": "主动偿付或派息造成现金下降",
+        "required_checks": [
+          "偿债记录",
+          "股利及回购"
+        ],
+        "possible_counterevidence": "不存在可解释现金变动的事项"
+      }
+    ]
+  },
+  {
+    "id": "FIN008",
+    "title": "商誉扩张与收购业务亏损",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "goodwill",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".20"
+      },
+      {
+        "metric": "acquired_business_margin",
+        "transform": "level",
+        "op": "le",
+        "threshold": "-.05",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "收购业绩低于预期",
+        "required_checks": [
+          "被收购方分部利润",
+          "减值测试"
+        ],
+        "possible_counterevidence": "剔除一次性事项后达到预期"
+      },
+      {
+        "id": "H2",
+        "explanation": "并购整合阶段投入前置",
+        "required_checks": [
+          "整合成本",
+          "投产计划"
+        ],
+        "possible_counterevidence": "成本上涨与整合无关"
+      }
+    ]
+  },
+  {
+    "id": "FIN009",
+    "title": "研发投入和新品收入同步回落",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "rd_expense",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.12"
+      },
+      {
+        "metric": "new_product_revenue",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "研发和产品管线承压",
+        "required_checks": [
+          "研发人员与项目",
+          "新品路线图"
+        ],
+        "possible_counterevidence": "费用转化为开发支出且核心项目正常"
+      },
+      {
+        "id": "H2",
+        "explanation": "产品发布周期错位",
+        "required_checks": [
+          "发布日历",
+          "历史同期"
+        ],
+        "possible_counterevidence": "同推出月份的表现也下降"
+      }
+    ]
+  },
+  {
+    "id": "FIN010",
+    "title": "资本开支扩张与自由现金流恶化",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "capex",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".20"
+      },
+      {
+        "metric": "free_cash_flow",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "扩产压低可用现金",
+        "required_checks": [
+          "资本开支分项",
+          "项目投资计划"
+        ],
+        "possible_counterevidence": "自由现金流变动由经营活动主导"
+      },
+      {
+        "id": "H2",
+        "explanation": "建设付款节点集中",
+        "required_checks": [
+          "工程进度",
+          "付款节点"
+        ],
+        "possible_counterevidence": "资本开支没有阶段性计划"
+      }
+    ]
+  },
+  {
+    "id": "FIN011",
+    "title": "净利率下降与费用率上升",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "net_margin",
+        "transform": "change",
+        "op": "le",
+        "threshold": "-.03",
+        "unit": "ratio"
+      },
+      {
+        "metric": "selling_expense_ratio",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".02",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "促销支出影响盈利",
+        "required_checks": [
+          "渠道费用",
+          "促销活动"
+        ],
+        "possible_counterevidence": "营销费用变化与利润下降无关"
+      },
+      {
+        "id": "H2",
+        "explanation": "会计重分类",
+        "required_checks": [
+          "调整说明"
+        ],
+        "possible_counterevidence": "列报口径保持一致"
+      }
+    ]
+  },
+  {
+    "id": "FIN012",
+    "title": "应收天数上行与现金回收承压",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "receivable_days",
+        "transform": "change",
+        "op": "ge",
+        "threshold": "8",
+        "unit": "days"
+      },
+      {
+        "metric": "cfo_to_revenue",
+        "transform": "change",
+        "op": "le",
+        "threshold": "-.04",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "回款质量恶化",
+        "required_checks": [
+          "账龄",
+          "实际收款"
+        ],
+        "possible_counterevidence": "逾期占比下降"
+      },
+      {
+        "id": "H2",
+        "explanation": "短期季节性",
+        "required_checks": [
+          "历史同期",
+          "业务结构"
+        ],
+        "possible_counterevidence": "相同季节历史上无偏离"
+      }
+    ]
+  },
+  {
+    "id": "FIN013",
+    "title": "流动比率偏低且继续下降",
+    "category": "financial",
+    "severity": "high",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "current_ratio",
+        "transform": "level",
+        "op": "le",
+        "threshold": "1",
+        "unit": "ratio"
+      },
+      {
+        "metric": "current_ratio",
+        "transform": "change",
+        "op": "le",
+        "threshold": "-.20",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "短期偿债缓冲减少",
+        "required_checks": [
+          "到期结构",
+          "授信"
+        ],
+        "possible_counterevidence": "可动用授信充分"
+      },
+      {
+        "id": "H2",
+        "explanation": "预收增加抬高流动负债",
+        "required_checks": [
+          "合同负债",
+          "收款计划"
+        ],
+        "possible_counterevidence": "合同负债未增加"
+      }
+    ]
+  },
+  {
+    "id": "FIN014",
+    "title": "资产减值率上升",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "asset_impairment_to_revenue",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".025",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "资产可回收金额降低",
+        "required_checks": [
+          "减值明细",
+          "可回收金额假设"
+        ],
+        "possible_counterevidence": "减值仅涉及已退出非核心资产"
+      },
+      {
+        "id": "H2",
+        "explanation": "集中清理旧资产",
+        "required_checks": [
+          "资产处置计划"
+        ],
+        "possible_counterevidence": "相同风险持续在现有生产资产"
+      }
+    ]
+  },
+  {
+    "id": "FIN015",
+    "title": "收入下降但销售费用逆势增长",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "revenue",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.12"
+      },
+      {
+        "metric": "selling_expense",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "获客效率变弱",
+        "required_checks": [
+          "渠道销量",
+          "营销活动转化"
+        ],
+        "possible_counterevidence": "新增支出对应延后确认的销售"
+      },
+      {
+        "id": "H2",
+        "explanation": "海外网络建设前置",
+        "required_checks": [
+          "区域费用",
+          "开店计划"
+        ],
+        "possible_counterevidence": "费用来自成熟区域"
+      }
+    ]
+  },
+  {
+    "id": "FIN016",
+    "title": "毛利率偏低且营收下降",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "gross_margin",
+        "transform": "level",
+        "op": "le",
+        "threshold": ".15",
+        "unit": "ratio"
+      },
+      {
+        "metric": "revenue",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.10"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "量价共同承压",
+        "required_checks": [
+          "品类毛利",
+          "价格与销量"
+        ],
+        "possible_counterevidence": "短期收缩由主动退出低毛利业务造成"
+      },
+      {
+        "id": "H2",
+        "explanation": "原材料或汇率扰动",
+        "required_checks": [
+          "采购价格",
+          "汇率影响"
+        ],
+        "possible_counterevidence": "成本和汇率基本稳定"
+      }
+    ]
+  },
+  {
+    "id": "FIN017",
+    "title": "净负债权益比抬升和现金回落",
+    "category": "financial",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "net_debt_to_equity",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".15",
+        "unit": "ratio"
+      },
+      {
+        "metric": "cash_and_equivalents",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.12"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "净融资依赖上升",
+        "required_checks": [
+          "有息债务明细",
+          "融资用途"
+        ],
+        "possible_counterevidence": "净负债变化主要由权益下降驱动"
+      },
+      {
+        "id": "H2",
+        "explanation": "收购或季节支付占用现金",
+        "required_checks": [
+          "资金流向",
+          "季节性付款"
+        ],
+        "possible_counterevidence": "资金长期用于经营亏损"
+      }
+    ]
+  },
+  {
+    "id": "IND001",
+    "title": "行业需求趋弱与产能扩张",
+    "category": "industry",
+    "severity": "high",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "demand",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.05"
+      },
+      {
+        "metric": "capacity",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".10"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "供需错配积累",
+        "required_checks": [
+          "需求订单",
+          "有效产能"
+        ],
+        "possible_counterevidence": "有效产能没有上升"
+      },
+      {
+        "id": "H2",
+        "explanation": "行业季节与备案产能口径错配",
+        "required_checks": [
+          "同期对照",
+          "名义与有效产能"
+        ],
+        "possible_counterevidence": "同口径有效供给持续增加"
+      }
+    ]
+  },
+  {
+    "id": "IND002",
+    "title": "价格回落与库存增长",
+    "category": "industry",
+    "severity": "medium",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "unit_price",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.10"
+      },
+      {
+        "metric": "inventory",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "需求疲软导致累库",
+        "required_checks": [
+          "订单",
+          "渠道库存"
+        ],
+        "possible_counterevidence": "需求与累计交付均改善"
+      },
+      {
+        "id": "H2",
+        "explanation": "供给周期或库存统计范围变化",
+        "required_checks": [
+          "生产节奏",
+          "库存覆盖"
+        ],
+        "possible_counterevidence": "统计范围稳定且产量下降"
+      }
+    ]
+  },
+  {
+    "id": "IND003",
+    "title": "库存下降与开工率改善",
+    "category": "industry",
+    "severity": "low",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "inventory",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.10"
+      },
+      {
+        "metric": "utilization",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".04",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "终端需求改善带动去库",
+        "required_checks": [
+          "终端出货",
+          "订单"
+        ],
+        "possible_counterevidence": "出货和订单未改善"
+      },
+      {
+        "id": "H2",
+        "explanation": "供应链跨环节转移库存",
+        "required_checks": [
+          "上下游库存"
+        ],
+        "possible_counterevidence": "不同环节都同步去库"
+      }
+    ]
+  },
+  {
+    "id": "IND004",
+    "title": "上游成本下降而下游报价稳定",
+    "category": "industry",
+    "severity": "low",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "input_cost",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.10"
+      },
+      {
+        "metric": "unit_price",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": "-.02"
+      },
+      {
+        "metric": "unit_price",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": ".02"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "下游价差可能扩大",
+        "required_checks": [
+          "采购结算",
+          "下游单位毛利"
+        ],
+        "possible_counterevidence": "存量采购合同锁价且单位毛利未改善"
+      },
+      {
+        "id": "H2",
+        "explanation": "上下游价格存在时滞",
+        "required_checks": [
+          "同规格长期订单",
+          "传导周期"
+        ],
+        "possible_counterevidence": "历史结算显示快速传导"
+      }
+    ]
+  },
+  {
+    "id": "IND005",
+    "title": "企业销量持续跑赢行业",
+    "category": "industry",
+    "severity": "low",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "sales_volume",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".10",
+        "compare_metric": "industry_sales_volume"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "同口径份额增长",
+        "required_checks": [
+          "市场份额",
+          "各渠道销量"
+        ],
+        "possible_counterevidence": "同口径份额并未上升"
+      },
+      {
+        "id": "H2",
+        "explanation": "统计覆盖或基数变化",
+        "required_checks": [
+          "数据样本范围",
+          "去年同期基数"
+        ],
+        "possible_counterevidence": "样本覆盖与基数正常"
+      }
+    ]
+  },
+  {
+    "id": "IND006",
+    "title": "份额增长与毛利率下降",
+    "category": "industry",
+    "severity": "medium",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "market_share",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".02",
+        "unit": "ratio"
+      },
+      {
+        "metric": "gross_margin",
+        "transform": "change",
+        "op": "le",
+        "threshold": "-.02",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "折扣促销换取份额",
+        "required_checks": [
+          "成交价格",
+          "销售折扣"
+        ],
+        "possible_counterevidence": "销量提升集中在高毛利产品"
+      },
+      {
+        "id": "H2",
+        "explanation": "结构升级期成本摊销",
+        "required_checks": [
+          "产线成本",
+          "车型或产品构成"
+        ],
+        "possible_counterevidence": "产品结构和单位成本未变"
+      }
+    ]
+  },
+  {
+    "id": "IND007",
+    "title": "集中度上升与退出产能增加",
+    "category": "industry",
+    "severity": "low",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "cr5",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".03",
+        "unit": "ratio"
+      },
+      {
+        "metric": "exited_capacity",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".20"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "行业出清强化集中度",
+        "required_checks": [
+          "退出产线清单",
+          "分厂商份额"
+        ],
+        "possible_counterevidence": "退出产能来自主要企业且头部份额下降"
+      },
+      {
+        "id": "H2",
+        "explanation": "集中度口径发生变更",
+        "required_checks": [
+          "集中度样本",
+          "退出产能定义"
+        ],
+        "possible_counterevidence": "同口径面板仍显示集中度上升"
+      }
+    ]
+  },
+  {
+    "id": "IND008",
+    "title": "库存与开工率同时承压",
+    "category": "industry",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "inventory",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".20"
+      },
+      {
+        "metric": "utilization",
+        "transform": "change",
+        "op": "le",
+        "threshold": "-.08",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "终端下单下降",
+        "required_checks": [
+          "新订单",
+          "库存去向"
+        ],
+        "possible_counterevidence": "需求高频记录持续改善"
+      },
+      {
+        "id": "H2",
+        "explanation": "检修导致开工变动",
+        "required_checks": [
+          "产线检修",
+          "季节性安排"
+        ],
+        "possible_counterevidence": "开工下滑产线无集中检修"
+      }
+    ]
+  },
+  {
+    "id": "IND009",
+    "title": "销售增长而价格明显回落",
+    "category": "industry",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "sales_volume",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".20"
+      },
+      {
+        "metric": "unit_price",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "降价驱动出货",
+        "required_checks": [
+          "同规格价格",
+          "分区域销量"
+        ],
+        "possible_counterevidence": "同品价格稳定且低价产品权重提升"
+      },
+      {
+        "id": "H2",
+        "explanation": "新增低价产品改变结构",
+        "required_checks": [
+          "分产品收入",
+          "产品结构"
+        ],
+        "possible_counterevidence": "同产品和地区也大幅降价"
+      }
+    ]
+  },
+  {
+    "id": "IND010",
+    "title": "产能利用率回落且订单下滑",
+    "category": "industry",
+    "severity": "medium",
+    "consecutive": 2,
+    "conditions": [
+      {
+        "metric": "utilization",
+        "transform": "change",
+        "op": "le",
+        "threshold": "-.06",
+        "unit": "ratio"
+      },
+      {
+        "metric": "order_volume",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "供需边际转弱",
+        "required_checks": [
+          "新增订单",
+          "取消率"
+        ],
+        "possible_counterevidence": "订单统计下降但实际交付及在手订单稳定"
+      },
+      {
+        "id": "H2",
+        "explanation": "大额订单交付周期正常拉长",
+        "required_checks": [
+          "订单结构",
+          "交付排期"
+        ],
+        "possible_counterevidence": "同类合同订单量下降"
+      }
+    ]
+  },
+  {
+    "id": "VAL001",
+    "title": "经营回报改善与估值倍数下降",
+    "category": "valuation",
+    "severity": "low",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "roic_average",
+        "transform": "change",
+        "op": "ge",
+        "threshold": ".02",
+        "unit": "ratio"
+      },
+      {
+        "metric": "pe_ttm",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.15"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "市场可能下调增长预期",
+        "required_checks": [
+          "一致预期版本",
+          "风险披露"
+        ],
+        "possible_counterevidence": "预期盈利和风险均稳定"
+      },
+      {
+        "id": "H2",
+        "explanation": "行业估值中枢整体下降",
+        "required_checks": [
+          "同期同业估值"
+        ],
+        "possible_counterevidence": "同业估值未下降"
+      }
+    ]
+  },
+  {
+    "id": "VAL002",
+    "title": "估值提升与盈利预期回落",
+    "category": "valuation",
+    "severity": "medium",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "pe_ttm",
+        "transform": "yoy",
+        "op": "ge",
+        "threshold": ".20"
+      },
+      {
+        "metric": "forward_earnings",
+        "transform": "yoy",
+        "op": "le",
+        "threshold": "-.10"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "价格和预期盈利出现背离",
+        "required_checks": [
+          "估值基准",
+          "冻结预期版本"
+        ],
+        "possible_counterevidence": "换用同一口径后背离消失"
+      },
+      {
+        "id": "H2",
+        "explanation": "滚动分母或覆盖机构改变",
+        "required_checks": [
+          "指数构成",
+          "预测样本范围"
+        ],
+        "possible_counterevidence": "滚动期间和机构覆盖稳定"
+      }
+    ]
+  },
+  {
+    "id": "VAL003",
+    "title": "同业资本回报相近且相对估值较高",
+    "category": "valuation",
+    "severity": "low",
+    "consecutive": 1,
+    "conditions": [
+      {
+        "metric": "roic_peer_gap",
+        "transform": "level",
+        "op": "ge",
+        "threshold": "-.02",
+        "unit": "ratio"
+      },
+      {
+        "metric": "roic_peer_gap",
+        "transform": "level",
+        "op": "le",
+        "threshold": ".02",
+        "unit": "ratio"
+      },
+      {
+        "metric": "pe_relative_premium",
+        "transform": "level",
+        "op": "ge",
+        "threshold": ".50",
+        "unit": "ratio"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "explanation": "盈利质量或成长性溢价",
+        "required_checks": [
+          "同行增长预期",
+          "现金流质量"
+        ],
+        "possible_counterevidence": "同口径现金流与增长预期相同"
+      },
+      {
+        "id": "H2",
+        "explanation": "业务风险与资本结构差异",
+        "required_checks": [
+          "业务组合",
+          "资本结构"
+        ],
+        "possible_counterevidence": "同行业务风险和资本结构相近"
+      }
+    ]
+  }
+]

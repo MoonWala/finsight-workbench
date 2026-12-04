@@ -1,0 +1,47 @@
+{
+  "data_kind": "test",
+  "companies": [
+    {
+      "entity_id": "A",
+      "primary_product": "乘用车",
+      "revenue_model": "整车及售后",
+      "geography": "境内",
+      "company_size": "成熟规模",
+      "development_stage": "成熟期",
+      "capital_structure": "中等杠杆",
+      "source": {
+        "source": "Phase 3 手算夹具",
+        "locator": "示例输入表",
+        "available_on": "2025-04-01"
+      }
+    },
+    {
+      "entity_id": "B",
+      "primary_product": "乘用车",
+      "revenue_model": "整车及售后",
+      "geography": "境内",
+      "company_size": "成熟规模",
+      "development_stage": "成熟期",
+      "capital_structure": "中等杠杆",
+      "source": {
+        "source": "Phase 3 手算夹具",
+        "locator": "示例输入表",
+        "available_on": "2025-04-01"
+      }
+    },
+    {
+      "entity_id": "C",
+      "primary_product": "乘用车",
+      "revenue_model": "整车及售后",
+      "geography": "全球",
+      "company_size": "成熟规模",
+      "development_stage": "成熟期",
+      "capital_structure": "中等杠杆",
+      "source": {
+        "source": "Phase 3 手算夹具",
+        "locator": "示例输入表",
+        "available_on": "2025-04-01"
+      }
+    }
+  ]
+}

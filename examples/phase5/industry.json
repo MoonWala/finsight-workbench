@@ -1,0 +1,70 @@
+{
+  "context": {
+    "entity_id": "SYNTHETIC",
+    "data_kind": "test",
+    "sector_kind": "nonfinancial",
+    "currency": "CNY",
+    "monetary_unit": "百万CNY",
+    "as_of": "2024-12-31",
+    "sources": [
+      {
+        "source_id": "synthetic:phase5",
+        "locator": "基期与手算假设",
+        "available_on": "2024-12-31"
+      }
+    ]
+  },
+  "industry": "automotive",
+  "scenario": "base",
+  "geography": "合成中国市场",
+  "quantity_unit": "万辆",
+  "non_overlapping": true,
+  "years": [
+    {
+      "year": 2025,
+      "segments": [
+        {
+          "id": "A",
+          "drivers": {
+            "population": "100",
+            "penetration": ".4",
+            "frequency": "1",
+            "price": "2"
+          }
+        },
+        {
+          "id": "B",
+          "drivers": {
+            "population": "50",
+            "penetration": ".2",
+            "frequency": "1",
+            "price": "3"
+          }
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "segments": [
+        {
+          "id": "A",
+          "drivers": {
+            "population": "100",
+            "penetration": ".5",
+            "frequency": "1",
+            "price": "2"
+          }
+        },
+        {
+          "id": "B",
+          "drivers": {
+            "population": "50",
+            "penetration": ".2",
+            "frequency": "1",
+            "price": "3"
+          }
+        }
+      ]
+    }
+  ]
+}

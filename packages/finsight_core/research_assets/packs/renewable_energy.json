@@ -1,0 +1,150 @@
+{
+  "industry_id": "renewable_energy",
+  "title": "新能源",
+  "version": "1.0.0",
+  "aliases": [
+    "光伏",
+    "储能",
+    "新能源电力设备",
+    "renewables"
+  ],
+  "scope": "以光伏、储能及其产业链为起点，按技术、环节、地域和容量口径界定。",
+  "metrics": [
+    {
+      "id": "installation",
+      "label": "新增装机",
+      "definition": "同期新增并网容量，明确 AC 或 DC",
+      "unit": "GW",
+      "frequency": "月",
+      "source_ids": [
+        "official"
+      ]
+    },
+    {
+      "id": "capacity",
+      "label": "有效产能",
+      "definition": "按产线投产及停机加权的期间可用产能",
+      "unit": "GW",
+      "frequency": "季度",
+      "source_ids": [
+        "provider",
+        "filings"
+      ]
+    },
+    {
+      "id": "utilization",
+      "label": "产能利用率",
+      "definition": "同期产量÷期间有效产能",
+      "unit": "%",
+      "frequency": "季度",
+      "source_ids": [
+        "provider",
+        "filings"
+      ]
+    },
+    {
+      "id": "unit_price",
+      "label": "产品价格",
+      "definition": "同技术路线和交易环节的价格",
+      "unit": "元/W",
+      "frequency": "周",
+      "source_ids": [
+        "provider"
+      ]
+    },
+    {
+      "id": "inventory",
+      "label": "期末库存",
+      "definition": "产业链同环节期末可售库存",
+      "unit": "GW",
+      "frequency": "月",
+      "source_ids": [
+        "provider",
+        "filings"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "official",
+      "label": "能源主管部门发布",
+      "role": "新增装机与政策原文"
+    },
+    {
+      "id": "provider",
+      "label": "经授权的行业统计及价格数据",
+      "role": "供需、报价和库存"
+    },
+    {
+      "id": "filings",
+      "label": "企业项目公告及财报",
+      "role": "产线投产、停机及产能校核"
+    }
+  ],
+  "research_framework": [
+    "按区域拆解装机与需求场景",
+    "追踪产能、开工、库存和价格",
+    "用政策执行和企业利润校验供需判断"
+  ],
+  "hypotheses": [
+    {
+      "question": "供给退出是否已推动行业修复？",
+      "supports": [
+        "有效产能收缩",
+        "库存下降且利用率回升"
+      ],
+      "falsifier": "仅报价上涨，库存和开工率变化未指向供需改善"
+    }
+  ],
+  "anomaly_rules": [
+    {
+      "id": "inventory_price_pressure",
+      "inputs": [
+        "inventory",
+        "unit_price",
+        "utilization"
+      ],
+      "condition": "库存上行且价格下降",
+      "check_first": "核对备货季节、产品等级和统计区域"
+    }
+  ],
+  "forecast_spec": {
+    "approach": "分区域装机与供需平衡",
+    "identity": "期末库存＝期初库存＋同期供应−同期消耗",
+    "inputs": [
+      "installation",
+      "capacity",
+      "utilization",
+      "inventory"
+    ],
+    "guardrail": "校准并网、出货和产能的时滞、技术口径及单位"
+  },
+  "chart_templates": [
+    {
+      "title": "装机与利用率",
+      "chart_type": "bar_line",
+      "metrics": [
+        "installation",
+        "utilization"
+      ]
+    },
+    {
+      "title": "价格和库存变化",
+      "chart_type": "line",
+      "metrics": [
+        "unit_price",
+        "inventory"
+      ]
+    }
+  ],
+  "report_outline": [
+    "区域装机与需求",
+    "产能利用率",
+    "技术路线与价格",
+    "供需和盈利边际",
+    "反证及风险"
+  ],
+  "methods": [
+    "pv_supply_demand"
+  ]
+}

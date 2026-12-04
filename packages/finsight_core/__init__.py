@@ -1,0 +1,1 @@
+"""Shared FinSight research engine."""

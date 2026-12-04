@@ -1,0 +1,38 @@
+{
+  "entity_id": "SYNTHETIC",
+  "industry": "汽车",
+  "scope": "合并财务年报",
+  "data_kind": "test",
+  "frequency": "annual",
+  "target_period": "2024-12-31",
+  "as_of": "2025-04-30",
+  "rule_ids": ["FIN001"],
+  "frames": [
+    {
+      "period_end": "2023-12-31",
+      "points": [
+        {
+          "metric": "revenue", "unit": "currency_unit:CNY", "value": "100000000",
+          "evidence": [{"source_id": "synthetic-2023", "locator": "合成利润表/营业收入", "available_on": "2024-03-30"}]
+        },
+        {
+          "metric": "operating_cash_flow", "unit": "currency_unit:CNY", "value": "40000000",
+          "evidence": [{"source_id": "synthetic-2023", "locator": "合成现金流量表/经营活动", "available_on": "2024-03-30"}]
+        }
+      ]
+    },
+    {
+      "period_end": "2024-12-31",
+      "points": [
+        {
+          "metric": "revenue", "unit": "currency_unit:CNY", "value": "125000000",
+          "evidence": [{"source_id": "synthetic-2024", "locator": "合成利润表/营业收入", "available_on": "2025-03-30"}]
+        },
+        {
+          "metric": "operating_cash_flow", "unit": "currency_unit:CNY", "value": "26000000",
+          "evidence": [{"source_id": "synthetic-2024", "locator": "合成现金流量表/经营活动", "available_on": "2025-03-30"}]
+        }
+      ]
+    }
+  ]
+}

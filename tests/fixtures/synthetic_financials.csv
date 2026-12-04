@@ -1,0 +1,4 @@
+entity_id,period_start,period_end,period_type,published_at,available_at,revision_id,currency,unit,consolidation,revenue,operating_cost,total_assets,total_liabilities,operating_cash_flow,net_profit
+SYNTHETIC,2023-01-01,2023-12-31,annual,2024-03-30,2024-03-30,original,CNY,million,consolidated,100,65,190,90,16,10
+SYNTHETIC,2024-01-01,2024-12-31,annual,2025-03-30,2025-03-30,original,CNY,million,consolidated,125,75,220,110,18,12
+SYNTHETIC,2024-01-01,2024-12-31,annual,2025-06-01,2025-06-02,revision-1,CNY,million,consolidated,130,78,220,110,20,12

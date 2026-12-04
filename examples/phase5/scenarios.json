@@ -1,0 +1,118 @@
+{
+  "cases": [
+    {
+      "context": {
+        "entity_id": "SYNTHETIC",
+        "data_kind": "test",
+        "sector_kind": "nonfinancial",
+        "currency": "CNY",
+        "monetary_unit": "亿元",
+        "as_of": "2024-12-31",
+        "sources": [
+          {
+            "source_id": "synthetic:phase5",
+            "locator": "基期与手算假设",
+            "available_on": "2024-12-31"
+          }
+        ]
+      },
+      "scenario": "low",
+      "source": {
+        "method": "base_growth",
+        "base_fcff": "10",
+        "annual_growth": ".08",
+        "years": 5
+      },
+      "wacc": ".11",
+      "terminal_growth": ".02",
+      "net_debt": "20",
+      "wacc_grid": [
+        ".09",
+        ".10",
+        ".11",
+        ".03"
+      ],
+      "growth_grid": [
+        ".02",
+        ".03",
+        ".04"
+      ]
+    },
+    {
+      "context": {
+        "entity_id": "SYNTHETIC",
+        "data_kind": "test",
+        "sector_kind": "nonfinancial",
+        "currency": "CNY",
+        "monetary_unit": "亿元",
+        "as_of": "2024-12-31",
+        "sources": [
+          {
+            "source_id": "synthetic:phase5",
+            "locator": "基期与手算假设",
+            "available_on": "2024-12-31"
+          }
+        ]
+      },
+      "scenario": "base",
+      "source": {
+        "method": "base_growth",
+        "base_fcff": "10",
+        "annual_growth": ".12",
+        "years": 5
+      },
+      "wacc": ".10",
+      "terminal_growth": ".03",
+      "net_debt": "20",
+      "wacc_grid": [
+        ".09",
+        ".10",
+        ".11",
+        ".03"
+      ],
+      "growth_grid": [
+        ".02",
+        ".03",
+        ".04"
+      ]
+    },
+    {
+      "context": {
+        "entity_id": "SYNTHETIC",
+        "data_kind": "test",
+        "sector_kind": "nonfinancial",
+        "currency": "CNY",
+        "monetary_unit": "亿元",
+        "as_of": "2024-12-31",
+        "sources": [
+          {
+            "source_id": "synthetic:phase5",
+            "locator": "基期与手算假设",
+            "available_on": "2024-12-31"
+          }
+        ]
+      },
+      "scenario": "high",
+      "source": {
+        "method": "base_growth",
+        "base_fcff": "10",
+        "annual_growth": ".15",
+        "years": 5
+      },
+      "wacc": ".09",
+      "terminal_growth": ".04",
+      "net_debt": "20",
+      "wacc_grid": [
+        ".09",
+        ".10",
+        ".11",
+        ".03"
+      ],
+      "growth_grid": [
+        ".02",
+        ".03",
+        ".04"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "target": "SYNTHETIC",
+  "objective": "用合成假设复算非金融公司五年 FCFF DCF，并逐格检查敏感性",
+  "data_kind": "test",
+  "as_of": "2024-12-31",
+  "tasks": ["valuation"],
+  "valuation": {
+    "context": {
+      "entity_id": "SYNTHETIC",
+      "data_kind": "test",
+      "sector_kind": "nonfinancial",
+      "currency": "CNY",
+      "monetary_unit": "亿元",
+      "as_of": "2024-12-31",
+      "sources": [
+        {
+          "source_id": "synthetic:phase5",
+          "locator": "基期与手算假设",
+          "available_on": "2024-12-31"
+        }
+      ]
+    },
+    "scenario": "base",
+    "source": {"method": "base_growth", "base_fcff": "10", "annual_growth": ".12", "years": 5},
+    "wacc": ".10",
+    "terminal_growth": ".03",
+    "net_debt": "20",
+    "wacc_grid": [".09", ".10", ".11", ".03"],
+    "growth_grid": [".02", ".03", ".04"]
+  }
+}

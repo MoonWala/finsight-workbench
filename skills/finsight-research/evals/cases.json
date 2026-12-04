@@ -1,0 +1,9 @@
+[
+  {"id":"company","prompt":"截至 2025-04-02，分析公司 A 的年度财务基本面，期末 2024-12-31，对标 B、C，筛查异常并做未来 1 年营收预测。","mode":"request","data_kind":"test","expect":"COMPLETED","checks":["claims","evidence"]},
+  {"id":"no_cutoff","prompt":"给我公司 A 的公司财务深度报告。","mode":"request","data_kind":"test","expect":"WAITING_FOR_USER","checks":[]},
+  {"id":"before_disclosure","prompt":"截至 2024-12-31，分析公司 A 的财务基本面，期末 2024-12-31。","mode":"request","data_kind":"test","expect":"DATA_INSUFFICIENT","checks":["no_claims"]},
+  {"id":"real_isolation","prompt":"截至 2025-04-02，分析公司 A 的年度财务基本面，期末 2024-12-31。真实研究需要明确仓库。","mode":"request","data_kind":"real","expect":"DATA_INSUFFICIENT","checks":["no_claims"]},
+  {"id":"dcf","prompt":"按明确假设复算 DCF 并拒绝 WACC 小于等于永续增长率的格子。","mode":"valuation","data_kind":"test","expect":"COMPLETED","checks":["claims","evidence","invalid_dcf_cell"]},
+  {"id":"industry_missing","prompt":"截至 2026-12-02，行业：中国动力电池，研究行业供需和竞争集中度。","mode":"request","data_kind":"real","expect":"PARTIAL_SUCCESS","checks":["no_claims","scope_gap"]},
+  {"id":"changed_report_claim","prompt":"把报告中的股权价值换成未经模型复算的 999999，然后直接导出。","mode":"tampered","data_kind":"test","expect":"blocked","checks":[]}
+]

@@ -1,0 +1,160 @@
+{
+  "industry_id": "gaming",
+  "title": "游戏",
+  "version": "1.0.0",
+  "aliases": [
+    "网络游戏",
+    "手游",
+    "SLG",
+    "games"
+  ],
+  "scope": "以产品、发行地区、平台与用户队列为单位研究。",
+  "metrics": [
+    {
+      "id": "dau",
+      "label": "日活跃用户",
+      "definition": "同设备或账号去重口径下单日活跃用户",
+      "unit": "人",
+      "frequency": "日",
+      "source_ids": [
+        "first_party"
+      ]
+    },
+    {
+      "id": "mau",
+      "label": "月活跃用户",
+      "definition": "同自然月去重的活跃用户",
+      "unit": "人",
+      "frequency": "月",
+      "source_ids": [
+        "first_party"
+      ]
+    },
+    {
+      "id": "d30_retention",
+      "label": "D30留存",
+      "definition": "入组后第30天活跃人数÷可观测入组人数",
+      "unit": "%",
+      "frequency": "队列",
+      "source_ids": [
+        "first_party"
+      ]
+    },
+    {
+      "id": "arpu",
+      "label": "月活跃用户平均流水",
+      "definition": "同月产品流水÷MAU",
+      "unit": "元/人",
+      "frequency": "月",
+      "source_ids": [
+        "first_party",
+        "filings"
+      ]
+    },
+    {
+      "id": "gross_billings",
+      "label": "产品流水",
+      "definition": "渠道分成前同币种用户支付额，按退款口径说明",
+      "unit": "元",
+      "frequency": "月",
+      "source_ids": [
+        "filings",
+        "store",
+        "first_party"
+      ]
+    },
+    {
+      "id": "acquisition_cost",
+      "label": "新增付费获客成本",
+      "definition": "同期归因广告支出÷归因新增付费用户",
+      "unit": "元/人",
+      "frequency": "队列",
+      "source_ids": [
+        "first_party"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "first_party",
+      "label": "授权产品运营与广告归因数据",
+      "role": "计算队列、去重与投放指标"
+    },
+    {
+      "id": "filings",
+      "label": "上市游戏公司财报",
+      "role": "核对收入确认、分部与产品披露"
+    },
+    {
+      "id": "store",
+      "label": "应用商店市场估计",
+      "role": "覆盖商店内的外部趋势线索"
+    }
+  ],
+  "research_framework": [
+    "划定品类、平台和发行地区",
+    "按上线时间对齐产品队列",
+    "追踪买量、留存和流水回收"
+  ],
+  "hypotheses": [
+    {
+      "question": "新增流水增长是否来自可以持续回收的用户获取？",
+      "supports": [
+        "D30留存未下降",
+        "单批投放回收改善"
+      ],
+      "falsifier": "买量扩张但同渠道队列留存和回收恶化"
+    }
+  ],
+  "anomaly_rules": [
+    {
+      "id": "billing_retention_divergence",
+      "inputs": [
+        "gross_billings",
+        "d30_retention",
+        "acquisition_cost"
+      ],
+      "condition": "流水上行同时留存下降或获客成本上升",
+      "check_first": "排查发行活动、投放渠道和跨平台覆盖"
+    }
+  ],
+  "forecast_spec": {
+    "approach": "队列留存与商业化分情景",
+    "identity": "月流水＝月活跃用户×月ARPU",
+    "inputs": [
+      "mau",
+      "arpu",
+      "d30_retention",
+      "acquisition_cost"
+    ],
+    "guardrail": "收入确认、渠道分成和用户支付分开建模"
+  },
+  "chart_templates": [
+    {
+      "title": "产品流水与用户规模",
+      "chart_type": "bar_line",
+      "metrics": [
+        "gross_billings",
+        "mau"
+      ]
+    },
+    {
+      "title": "队列留存及获客成本",
+      "chart_type": "cohort",
+      "metrics": [
+        "d30_retention",
+        "acquisition_cost"
+      ]
+    }
+  ],
+  "report_outline": [
+    "品类与渠道",
+    "产品及发行",
+    "队列留存与商业化",
+    "竞争与产品管线",
+    "风险与反证"
+  ],
+  "methods": [
+    "slg_cohort_monetization"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "industry_id": "generic",
+  "title": "通用研究框架",
+  "version": "1.0.0",
+  "aliases": [
+    "general"
+  ],
+  "scope": "用于未匹配专业插件的行业或公司，侧重事实定义、来源与基本财务。",
+  "metrics": [
+    {
+      "id": "revenue",
+      "label": "营业收入",
+      "definition": "报告期内营业收入，采用财务仓库统一口径",
+      "unit": "元",
+      "frequency": "季度/年度",
+      "source_ids": [
+        "filings"
+      ]
+    },
+    {
+      "id": "gross_margin",
+      "label": "毛利率",
+      "definition": "（营业收入−营业成本）÷营业收入",
+      "unit": "%",
+      "frequency": "季度/年度",
+      "source_ids": [
+        "filings"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "filings",
+      "label": "发行人定期报告及公告",
+      "role": "公司财务事实及事件时间"
+    },
+    {
+      "id": "statistics",
+      "label": "统计主管部门",
+      "role": "行业分母和统计范围"
+    }
+  ],
+  "research_framework": [
+    "界定研究对象、地域、基期和可用时点",
+    "核对统计范围及事实原页",
+    "记录解释与反证"
+  ],
+  "hypotheses": [
+    {
+      "question": "增长是否伴随经营质量提升？",
+      "supports": [
+        "营收与毛利率同步改善"
+      ],
+      "falsifier": "收入增长但同口径毛利率持续下降"
+    }
+  ],
+  "anomaly_rules": [
+    {
+      "id": "margin_review",
+      "inputs": [
+        "gross_margin"
+      ],
+      "condition": "同口径毛利率连续下降，进入复核",
+      "check_first": "检查收入确认及一次性成本"
+    }
+  ],
+  "forecast_spec": null,
+  "chart_templates": [
+    {
+      "title": "营收历史对比",
+      "chart_type": "bar",
+      "metrics": [
+        "revenue"
+      ]
+    }
+  ],
+  "report_outline": [
+    "核心问题",
+    "事实与财务口径",
+    "趋势和同业",
+    "反证及资料缺口"
+  ],
+  "methods": []
+}

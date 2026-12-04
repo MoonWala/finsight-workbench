@@ -1,0 +1,26 @@
+{
+  "context": {
+    "industry": "汽车",
+    "scope": "合成案例，中国乘用车口径",
+    "period_start": "2024-01-01",
+    "period_end": "2024-12-31",
+    "as_of": "2025-04-30",
+    "data_kind": "test",
+    "sources": [
+      {
+        "source": "Phase 3 手算夹具",
+        "locator": "示例输入表",
+        "available_on": "2025-04-01"
+      }
+    ]
+  },
+  "quantity_unit": "辆",
+  "opening_inventory": "50",
+  "production": "120",
+  "imports": "10",
+  "domestic_consumption": "100",
+  "exports": "20",
+  "losses": "2",
+  "adjustments": "-1",
+  "reported_closing_inventory": "56"
+}

@@ -1,0 +1,11 @@
+{
+  "entity_id": "SYNTHETIC",
+  "metric": "operating_profit",
+  "period_end": "2024-12-31",
+  "unit": "百万CNY",
+  "scope": "合并年报",
+  "forecast_source_id": "synthetic:internal",
+  "actual_source_id": "synthetic:filing",
+  "as_of": "2025-05-10",
+  "near_zero_floor": "1"
+}

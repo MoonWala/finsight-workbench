@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "entity_id": "SYNTHETIC",
+      "metric": "operating_profit",
+      "period_end": "2024-12-31",
+      "unit": "百万CNY",
+      "scope": "合并年报",
+      "data_kind": "test",
+      "kind": "forecast",
+      "version": "v1",
+      "value": "100",
+      "issued_on": "2024-10-01",
+      "source_kind": "internal_model",
+      "evidence": {
+        "source_id": "synthetic:internal",
+        "locator": "冻结模型/v1",
+        "available_on": "2024-10-01"
+      }
+    },
+    {
+      "entity_id": "SYNTHETIC",
+      "metric": "operating_profit",
+      "period_end": "2024-12-31",
+      "unit": "百万CNY",
+      "scope": "合并年报",
+      "data_kind": "test",
+      "kind": "forecast",
+      "version": "v2",
+      "value": "120",
+      "issued_on": "2025-01-15",
+      "source_kind": "internal_model",
+      "evidence": {
+        "source_id": "synthetic:internal",
+        "locator": "冻结模型/v2",
+        "available_on": "2025-01-15"
+      }
+    },
+    {
+      "entity_id": "SYNTHETIC",
+      "metric": "operating_profit",
+      "period_end": "2024-12-31",
+      "unit": "百万CNY",
+      "scope": "合并年报",
+      "data_kind": "test",
+      "kind": "forecast",
+      "version": "v3",
+      "value": "145",
+      "issued_on": "2025-05-01",
+      "source_kind": "internal_model",
+      "evidence": {
+        "source_id": "synthetic:internal",
+        "locator": "冻结模型/v3",
+        "available_on": "2025-05-01"
+      }
+    },
+    {
+      "entity_id": "SYNTHETIC",
+      "metric": "operating_profit",
+      "period_end": "2024-12-31",
+      "unit": "百万CNY",
+      "scope": "合并年报",
+      "data_kind": "test",
+      "kind": "actual",
+      "version": "initial",
+      "value": "140",
+      "initial_release_on": "2025-03-31",
+      "evidence": {
+        "source_id": "synthetic:filing",
+        "locator": "合成披露表",
+        "available_on": "2025-03-31"
+      }
+    }
+  ]
+}

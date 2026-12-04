@@ -1,0 +1,2157 @@
+{
+  "metrics": [
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "revenue",
+      "display_name": "营业收入",
+      "description": "合并口径应采用营业收入科目。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "revenue",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "operating_cost",
+      "display_name": "营业成本",
+      "description": "与同一报告期间的营业收入配对。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "operating_cost",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "total_assets",
+      "display_name": "总资产",
+      "description": "期末余额。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "total_assets",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "total_liabilities",
+      "display_name": "总负债",
+      "description": "期末余额。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "total_liabilities",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "operating_cash_flow",
+      "display_name": "经营活动现金流净额",
+      "description": "覆盖完整报告期间。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "operating_cash_flow",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "net_profit",
+      "display_name": "净利润",
+      "description": "与经营现金流使用相同合并范围。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "net_profit",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "total_equity",
+      "display_name": "所有者权益合计",
+      "description": "期末余额，用于资产负债表勾稽。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "total_equity",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "current_assets",
+      "display_name": "流动资产合计",
+      "description": "与非流动资产合计勾稽总资产。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "current_assets",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "non_current_assets",
+      "display_name": "非流动资产合计",
+      "description": "与流动资产合计勾稽总资产。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "non_current_assets",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "revenue_yoy",
+      "display_name": "营业收入同比",
+      "description": "使用上年同期、同币种、同报告类型和同合并范围的营业收入。",
+      "category": "growth",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "revenue / prior_year_revenue - 1",
+      "input_metrics": [
+        "revenue"
+      ],
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "gross_margin",
+      "display_name": "毛利率",
+      "description": "同一报告期间的营业收入与营业成本。",
+      "category": "profitability",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "(revenue - operating_cost) / revenue",
+      "input_metrics": [
+        "revenue",
+        "operating_cost"
+      ],
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "debt_asset_ratio",
+      "display_name": "资产负债率",
+      "description": "同一报告期末的资产与负债。",
+      "category": "leverage",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "total_liabilities / total_assets",
+      "input_metrics": [
+        "total_liabilities",
+        "total_assets"
+      ],
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "operating_cash_flow_to_net_profit",
+      "display_name": "经营现金流与净利润比",
+      "description": "同一报告期间的经营活动现金流净额与净利润。",
+      "category": "cash_flow",
+      "unit": "ratio",
+      "display_unit": "multiple",
+      "currency": "not_applicable",
+      "formula": "operating_cash_flow / net_profit",
+      "input_metrics": [
+        "operating_cash_flow",
+        "net_profit"
+      ],
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "operating_profit",
+      "display_name": "营业利润",
+      "description": "同一期间财报披露的营业利润。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "operating_profit",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "net_profit_parent",
+      "display_name": "归母净利润",
+      "description": "归属于母公司所有者的净利润。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "net_profit_parent",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "net_profit_ex_nonrecurring",
+      "display_name": "扣非归母净利润",
+      "description": "扣除非经常性损益后的归母净利润。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "net_profit_ex_nonrecurring",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "inventory",
+      "display_name": "存货",
+      "description": "期末存货账面余额口径一致。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "inventory",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "receivables",
+      "display_name": "应收账款",
+      "description": "期末应收账款账面价值。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "receivables",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "payables",
+      "display_name": "应付账款",
+      "description": "期末应付账款账面价值。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "payables",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "current_liabilities",
+      "display_name": "流动负债",
+      "description": "期末流动负债合计。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "current_liabilities",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "cash_and_equivalents",
+      "display_name": "现金及现金等价物",
+      "description": "现金流量表同口径期末余额。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "cash_and_equivalents",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "debt_interest_bearing",
+      "display_name": "有息负债",
+      "description": "期末有息负债，明确租赁是否纳入。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "debt_interest_bearing",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "short_term_debt",
+      "display_name": "短期有息负债",
+      "description": "一年以内需要偿还的有息负债。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "short_term_debt",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "capex",
+      "display_name": "资本开支",
+      "description": "购建固定资产、无形资产和其他长期资产现金流出正值。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "capex",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "depreciation_amortization",
+      "display_name": "折旧与摊销",
+      "description": "同期间可核对的折旧与摊销合计。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "depreciation_amortization",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "interest_expense",
+      "display_name": "利息支出",
+      "description": "同期间费用化利息支出正值。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "interest_expense",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "selling_expense",
+      "display_name": "销售费用",
+      "description": "同期间合并销售费用。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "selling_expense",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "admin_expense",
+      "display_name": "管理费用",
+      "description": "同期间合并管理费用。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "admin_expense",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "rd_expense",
+      "display_name": "研发费用",
+      "description": "同期间费用化研发支出。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "rd_expense",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "finance_expense",
+      "display_name": "财务费用",
+      "description": "同期间财务费用，可含净收益。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "finance_expense",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "goodwill",
+      "display_name": "商誉",
+      "description": "期末账面商誉。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "goodwill",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "credit_loss_allowance",
+      "display_name": "应收损失准备",
+      "description": "期末与应收账款对应的减值准备。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "credit_loss_allowance",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "inventory_impairment",
+      "display_name": "存货跌价准备",
+      "description": "期末存货跌价准备余额。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "inventory_impairment",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "asset_impairment",
+      "display_name": "资产减值损失",
+      "description": "报告期资产减值损失，费用以正值记录。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "asset_impairment",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "nopat",
+      "display_name": "税后经营利润",
+      "description": "按明确税率与非经营项目口径提供。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "nopat",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "invested_capital",
+      "display_name": "投入资本",
+      "description": "期末投入资本，沿用同一估计口径。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "invested_capital",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "dividends",
+      "display_name": "已支付股利",
+      "description": "期间现金股利，使用正值。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "dividends",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "ebit",
+      "display_name": "息税前利润",
+      "description": "明确经营及非经营项目口径的息税前利润。",
+      "category": "financial_input",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "source_field": "ebit",
+      "input_metrics": []
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "gross_profit",
+      "display_name": "毛利润",
+      "description": "营业收入 − 营业成本",
+      "category": "profitability",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "formula": "营业收入 − 营业成本",
+      "input_metrics": [
+        "revenue",
+        "operating_cost"
+      ],
+      "calculator": "difference"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "operating_margin",
+      "display_name": "营业利润率",
+      "description": "营业利润 ÷ 营业收入",
+      "category": "profitability",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "营业利润 ÷ 营业收入",
+      "input_metrics": [
+        "operating_profit",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "net_margin",
+      "display_name": "净利率",
+      "description": "合并净利润 ÷ 营业收入",
+      "category": "profitability",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "合并净利润 ÷ 营业收入",
+      "input_metrics": [
+        "net_profit",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "net_profit_parent_yoy",
+      "display_name": "归母净利润同比",
+      "description": "本期归母净利润 ÷ 上年同期归母净利润 − 1",
+      "category": "growth",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "本期归母净利润 ÷ 上年同期归母净利润 − 1",
+      "input_metrics": [
+        "net_profit_parent"
+      ],
+      "calculator": "yoy",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "net_profit_ex_nonrecurring_yoy",
+      "display_name": "扣非归母净利润同比",
+      "description": "本期扣非归母净利润 ÷ 上年同期扣非归母净利润 − 1",
+      "category": "growth",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "本期扣非归母净利润 ÷ 上年同期扣非归母净利润 − 1",
+      "input_metrics": [
+        "net_profit_ex_nonrecurring"
+      ],
+      "calculator": "yoy",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "revenue_cagr_3y",
+      "display_name": "营收三年复合增长率",
+      "description": "(本期营业收入 ÷ 三年前同期营业收入)^(1/3) − 1",
+      "category": "growth",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "(本期营业收入 ÷ 三年前同期营业收入)^(1/3) − 1",
+      "input_metrics": [
+        "revenue"
+      ],
+      "calculator": "cagr3",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "roe_average",
+      "display_name": "平均权益净资产收益率",
+      "description": "合并净利润 ÷ 平均所有者权益",
+      "category": "profitability",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "合并净利润 ÷ 平均所有者权益",
+      "input_metrics": [
+        "net_profit",
+        "total_equity"
+      ],
+      "calculator": "average_ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "roa_average",
+      "display_name": "平均资产回报率",
+      "description": "合并净利润 ÷ 平均总资产",
+      "category": "profitability",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "合并净利润 ÷ 平均总资产",
+      "input_metrics": [
+        "net_profit",
+        "total_assets"
+      ],
+      "calculator": "average_ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "roic_average",
+      "display_name": "平均投入资本回报率",
+      "description": "税后经营利润 ÷ 平均投入资本",
+      "category": "profitability",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "税后经营利润 ÷ 平均投入资本",
+      "input_metrics": [
+        "nopat",
+        "invested_capital"
+      ],
+      "calculator": "average_ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "asset_turnover",
+      "display_name": "总资产周转率",
+      "description": "营业收入 ÷ 平均总资产",
+      "category": "efficiency",
+      "unit": "ratio",
+      "display_unit": "multiple",
+      "currency": "not_applicable",
+      "formula": "营业收入 ÷ 平均总资产",
+      "input_metrics": [
+        "revenue",
+        "total_assets"
+      ],
+      "calculator": "average_ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "equity_multiplier",
+      "display_name": "权益乘数",
+      "description": "平均总资产 ÷ 平均所有者权益",
+      "category": "leverage",
+      "unit": "ratio",
+      "display_unit": "multiple",
+      "currency": "not_applicable",
+      "formula": "平均总资产 ÷ 平均所有者权益",
+      "input_metrics": [
+        "total_assets",
+        "total_equity"
+      ],
+      "calculator": "average_to_average",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "inventory_days",
+      "display_name": "存货周转天数",
+      "description": "平均存货 ÷ 营业成本 × 期间天数",
+      "category": "efficiency",
+      "unit": "days",
+      "display_unit": "days",
+      "currency": "not_applicable",
+      "formula": "平均存货 ÷ 营业成本 × 期间天数",
+      "input_metrics": [
+        "inventory",
+        "operating_cost"
+      ],
+      "calculator": "average_days",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "receivable_days",
+      "display_name": "应收账款周转天数",
+      "description": "平均应收账款 ÷ 营业收入 × 期间天数",
+      "category": "efficiency",
+      "unit": "days",
+      "display_unit": "days",
+      "currency": "not_applicable",
+      "formula": "平均应收账款 ÷ 营业收入 × 期间天数",
+      "input_metrics": [
+        "receivables",
+        "revenue"
+      ],
+      "calculator": "average_days",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "payable_days",
+      "display_name": "应付账款周转天数",
+      "description": "平均应付账款 ÷ 营业成本 × 期间天数",
+      "category": "efficiency",
+      "unit": "days",
+      "display_unit": "days",
+      "currency": "not_applicable",
+      "formula": "平均应付账款 ÷ 营业成本 × 期间天数",
+      "input_metrics": [
+        "payables",
+        "operating_cost"
+      ],
+      "calculator": "average_days",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "current_ratio",
+      "display_name": "流动比率",
+      "description": "流动资产 ÷ 流动负债",
+      "category": "liquidity",
+      "unit": "ratio",
+      "display_unit": "multiple",
+      "currency": "not_applicable",
+      "formula": "流动资产 ÷ 流动负债",
+      "input_metrics": [
+        "current_assets",
+        "current_liabilities"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "quick_ratio",
+      "display_name": "速动比率",
+      "description": "(流动资产 − 存货) ÷ 流动负债，本口径未进一步扣除预付款",
+      "category": "liquidity",
+      "unit": "ratio",
+      "display_unit": "multiple",
+      "currency": "not_applicable",
+      "formula": "(流动资产 − 存货) ÷ 流动负债，本口径未进一步扣除预付款",
+      "input_metrics": [
+        "current_assets",
+        "inventory",
+        "current_liabilities"
+      ],
+      "calculator": "difference_ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "cash_ratio",
+      "display_name": "现金比率",
+      "description": "现金及现金等价物 ÷ 流动负债",
+      "category": "liquidity",
+      "unit": "ratio",
+      "display_unit": "multiple",
+      "currency": "not_applicable",
+      "formula": "现金及现金等价物 ÷ 流动负债",
+      "input_metrics": [
+        "cash_and_equivalents",
+        "current_liabilities"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "interest_coverage",
+      "display_name": "利息保障倍数",
+      "description": "息税前利润 ÷ 费用化利息支出",
+      "category": "liquidity",
+      "unit": "ratio",
+      "display_unit": "multiple",
+      "currency": "not_applicable",
+      "formula": "息税前利润 ÷ 费用化利息支出",
+      "input_metrics": [
+        "ebit",
+        "interest_expense"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "free_cash_flow",
+      "display_name": "自由现金流",
+      "description": "经营现金流净额 − 资本开支",
+      "category": "cash_flow",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "formula": "经营现金流净额 − 资本开支",
+      "input_metrics": [
+        "operating_cash_flow",
+        "capex"
+      ],
+      "calculator": "difference"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "capex_to_revenue",
+      "display_name": "资本开支强度",
+      "description": "资本开支 ÷ 营业收入",
+      "category": "cash_flow",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "资本开支 ÷ 营业收入",
+      "input_metrics": [
+        "capex",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "cfo_to_revenue",
+      "display_name": "营业收入现金含量",
+      "description": "经营现金流净额 ÷ 营业收入",
+      "category": "cash_flow",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "经营现金流净额 ÷ 营业收入",
+      "input_metrics": [
+        "operating_cash_flow",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "selling_expense_ratio",
+      "display_name": "销售费用率",
+      "description": "销售费用 ÷ 营业收入",
+      "category": "expense",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "销售费用 ÷ 营业收入",
+      "input_metrics": [
+        "selling_expense",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "admin_expense_ratio",
+      "display_name": "管理费用率",
+      "description": "管理费用 ÷ 营业收入",
+      "category": "expense",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "管理费用 ÷ 营业收入",
+      "input_metrics": [
+        "admin_expense",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "rd_expense_ratio",
+      "display_name": "研发费用率",
+      "description": "研发费用 ÷ 营业收入",
+      "category": "expense",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "研发费用 ÷ 营业收入",
+      "input_metrics": [
+        "rd_expense",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "finance_expense_ratio",
+      "display_name": "财务费用率",
+      "description": "财务费用 ÷ 营业收入",
+      "category": "expense",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "财务费用 ÷ 营业收入",
+      "input_metrics": [
+        "finance_expense",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "goodwill_to_assets",
+      "display_name": "商誉占总资产",
+      "description": "商誉 ÷ 总资产",
+      "category": "asset_quality",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "商誉 ÷ 总资产",
+      "input_metrics": [
+        "goodwill",
+        "total_assets"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "credit_loss_to_receivables",
+      "display_name": "应收损失准备占净额",
+      "description": "应收损失准备 ÷ 应收账款账面价值",
+      "category": "asset_quality",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "应收损失准备 ÷ 应收账款账面价值",
+      "input_metrics": [
+        "credit_loss_allowance",
+        "receivables"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "inventory_allowance_ratio",
+      "display_name": "存货跌价准备占净额",
+      "description": "存货跌价准备 ÷ 存货账面价值",
+      "category": "asset_quality",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "存货跌价准备 ÷ 存货账面价值",
+      "input_metrics": [
+        "inventory_impairment",
+        "inventory"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "asset_impairment_to_revenue",
+      "display_name": "资产减值损失占营收",
+      "description": "资产减值损失 ÷ 营业收入",
+      "category": "asset_quality",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "资产减值损失 ÷ 营业收入",
+      "input_metrics": [
+        "asset_impairment",
+        "revenue"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "interest_bearing_debt_to_assets",
+      "display_name": "有息负债率",
+      "description": "有息负债 ÷ 总资产",
+      "category": "leverage",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "有息负债 ÷ 总资产",
+      "input_metrics": [
+        "debt_interest_bearing",
+        "total_assets"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "short_term_debt_share",
+      "display_name": "短期有息负债占比",
+      "description": "短期有息负债 ÷ 有息负债",
+      "category": "leverage",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "短期有息负债 ÷ 有息负债",
+      "input_metrics": [
+        "short_term_debt",
+        "debt_interest_bearing"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "net_debt",
+      "display_name": "净负债",
+      "description": "有息负债 − 现金及现金等价物",
+      "category": "leverage",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "formula": "有息负债 − 现金及现金等价物",
+      "input_metrics": [
+        "debt_interest_bearing",
+        "cash_and_equivalents"
+      ],
+      "calculator": "difference"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "net_debt_to_equity",
+      "display_name": "净负债权益比",
+      "description": "净负债 ÷ 期末所有者权益",
+      "category": "leverage",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "净负债 ÷ 期末所有者权益",
+      "input_metrics": [
+        "debt_interest_bearing",
+        "cash_and_equivalents",
+        "total_equity"
+      ],
+      "calculator": "difference_ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "ebitda",
+      "display_name": "息税折旧摊销前利润",
+      "description": "息税前利润 + 折旧与摊销",
+      "category": "profitability",
+      "unit": "currency_unit",
+      "display_unit": "currency_unit",
+      "currency": "as_reported",
+      "formula": "息税前利润 + 折旧与摊销",
+      "input_metrics": [
+        "ebit",
+        "depreciation_amortization"
+      ],
+      "calculator": "sum"
+    },
+    {
+      "version": "1.0.0",
+      "entity_type": "company",
+      "period_types": [
+        "annual",
+        "quarterly",
+        "ytd",
+        "ttm"
+      ],
+      "revision_policy": "preserve_all_versions",
+      "point_in_time_required": true,
+      "source_priority": [
+        "audited_annual_report",
+        "official_periodic_report",
+        "licensed_data_provider"
+      ],
+      "null_policy": "keep_null",
+      "metric_id": "dividend_payout_ratio",
+      "display_name": "现金股利支付比率",
+      "description": "已支付现金股利 ÷ 归母净利润",
+      "category": "shareholder_returns",
+      "unit": "ratio",
+      "display_unit": "percent",
+      "currency": "not_applicable",
+      "formula": "已支付现金股利 ÷ 归母净利润",
+      "input_metrics": [
+        "dividends",
+        "net_profit_parent"
+      ],
+      "calculator": "ratio",
+      "zero_denominator_policy": "return_null",
+      "negative_base_policy": "manual_review"
+    }
+  ]
+}
